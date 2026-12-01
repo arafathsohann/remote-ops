@@ -1,0 +1,17 @@
+# Example inventory. Copy to ~/.claude/remote-ops/servers.toml and fill in your
+# own servers. Keep the real file private (it holds passwords and/or key paths) —
+# it is gitignored here and should never be committed.
+#
+# Fields: host, port (default 22), user (default root), password OR key, note.
+
+[server.edge-1]
+host = "203.0.113.10"
+user = "root"
+password = "change-me"
+note = "reverse proxy / edge box"
+
+[server.db-1]
+host = "203.0.113.20"
+user = "ubuntu"
+key = "~/.ssh/id_ed25519"
+note = "primary database host"
